@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(6, 190, 0);
+    font-family: 'Times New Roman';
+    text-align: center;
+}
+
+h1{
+    color: rgb(253, 0, 0);
+    font-family: 'Lucida Sans';
+    text-align: left;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+input{
+    margin-left: 20px;
+    width: 300px;
+}
+
+h2{
+    color: rgb(0, 0, 0);
+    margin: 5px;
+}
+
+h3{
+    color: rgb(255, 255, 255);
+    margin: 10px;
+}
